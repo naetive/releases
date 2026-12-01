@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "platform_commit": "179fef23a105a750c955d7566d63c1ff22e3d465",
-  "review_thread": "c1b46feb-fc28-440a-81ee-140264966c79",
+  "platform_commit": "962e93152686e2d7c33cfb613cf466a76e34c723",
+  "review_thread": "aaff02b5-5600-46e7-8d60-8d8fd2e6cf4f",
   "pieces": {
     "console": {
-      "version": "2026.12.01-5c5846d5",
-      "sha256": "872ad420d02913330df71a088c7e5c44cb04af4237ef6eea858d319470b9e228"
+      "version": "2026.12.01-b9a0b1eb",
+      "sha256": "b0cd50ac78ab9591345572617e795ab5dafe5d20f58c5af8d3f5083eed331ce7"
     }
   }
 }
