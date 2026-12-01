@@ -1,8 +1,8 @@
 {
   "v": 1,
-  "serial": 51,
+  "serial": 52,
   "rollback": false,
-  "platform_commit": "5c59458312444aec2c553dfc85b654626694af27",
+  "platform_commit": "179fef23a105a750c955d7566d63c1ff22e3d465",
   "pieces": {
     "tunnel": {
       "version": "2026.11.30-3bbfefb2",
@@ -13,8 +13,8 @@
       "sha256": "18121fde14bed1d6c9182134c883cd17d96d52bbda656bfe6531b3069029ae61"
     },
     "console": {
-      "version": "2026.12.01-cf89ee7d",
-      "sha256": "4806e226984f69304bee86661b43d41d95ea816ab2172663a41b090cb9ec40bd"
+      "version": "2026.12.01-5c5846d5",
+      "sha256": "872ad420d02913330df71a088c7e5c44cb04af4237ef6eea858d319470b9e228"
     }
   },
   "installers": {
