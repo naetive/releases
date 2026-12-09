@@ -1,19 +1,19 @@
 {
   "v": 1,
-  "platform_commit": "1ec1c47f83bffae0bb915c12315523cbdd237fb0",
-  "review_thread": "c72fd8de-645d-4bc6-8ebd-6550f2a30cbe",
+  "platform_commit": "7e20ba7ca43c9d3bfc10e515c082adde35939861",
+  "review_thread": "c8f5250e-1c9a-46e1-be1c-f5c56997fa55",
   "pieces": {
     "tunnel": {
-      "version": "2026.12.08-1b5a2eaa",
-      "sha256": "2ece2a366c85ee76f5971d5748e9ba08cded0fe5a4a820f8d3f39142f303e75f"
+      "version": "2026.12.08-802832f7",
+      "sha256": "7c6caad268e0576c667bb3baf8501291f63e2478246403a7c7fb40518c83adb5"
     },
     "cli": {
-      "version": "2026.12.08-0b51d2cc",
-      "sha256": "9354bc8cb2309a20c8dcc5c162c4947dea8417394e4c6dc493c73f7928e64b75"
+      "version": "2026.12.08-cf8deb09",
+      "sha256": "9318ce112f65818898622c678cad694defd7d150992eba839e19af4093647de5"
     },
     "console": {
-      "version": "2026.12.08-08bc4919",
-      "sha256": "4a6c0850ef50b98ecef0f525e60ac9178655637cf5b829a08263c196cde7eb3d"
+      "version": "2026.12.08-b33a1df0",
+      "sha256": "d885eeb9382a52fd76810b406483286083482fe84618657df7f61fd2b609001b"
     }
   }
 }
