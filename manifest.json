@@ -1,16 +1,16 @@
 {
   "v": 1,
-  "serial": 74,
+  "serial": 75,
   "rollback": false,
-  "platform_commit": "68ccefc880b626803015e07794433b0574809b91",
+  "platform_commit": "a3779fb79889f8ff3ae2e64cf8225da86f78d584",
   "pieces": {
     "tunnel": {
-      "version": "2026.12.09-5c510b4a",
-      "sha256": "78590367e911bca5676e8423614766a6535b9d26be77f2750463745e7bebf2dd"
+      "version": "2026.12.10-ce084634",
+      "sha256": "9e679f693ffed8ad520bf5001591cba5bb6228fba236ffded27c8ba4dfb7db7f"
     },
     "cli": {
-      "version": "2026.12.10-aeaa7871",
-      "sha256": "9fcc5fa212178cb23c68e4bb0072677ba062823446dcfb6a249f949a31348c5b"
+      "version": "2026.12.10-bad55ac7",
+      "sha256": "0f8d736c188b023b723f9a0af3bd30f73d4a2b88d6a56f287822c177b2c1b31f"
     },
     "console": {
       "version": "2026.12.10-4210d60f",
@@ -19,10 +19,10 @@
   },
   "installers": {
     "install.sh": {
-      "sha256": "318956561e57fe906d5f585faba165c3d05fc666158dca800ef74679d96d9810"
+      "sha256": "e55c7e4be61a08d2f6550d1393e0cee89952874d4a8e87bbaa047687684bd530"
     },
     "install.ps1": {
-      "sha256": "c0961de2d3d634a5befa193c04133a4f100b20d06d283605b360f0186f59e473"
+      "sha256": "e4ae5f44cfe343293f7ecbac912c4da5d09ff2ea0407a1b85b0aad9afdc348c1"
     }
   }
 }

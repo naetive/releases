@@ -1,11 +1,15 @@
 {
   "v": 1,
-  "platform_commit": "68ccefc880b626803015e07794433b0574809b91",
-  "review_thread": "5053b7e6-19dd-4f37-a370-628a72fbfc70",
+  "platform_commit": "a3779fb79889f8ff3ae2e64cf8225da86f78d584",
+  "review_thread": "a6025a84-1c3d-47c0-8ad4-1b0053779726",
   "pieces": {
-    "console": {
-      "version": "2026.12.10-4210d60f",
-      "sha256": "7c08d038c8aa5e7ec559e5893e0b637dc8d68b7c11a01d77a1e9d50d66fad938"
+    "tunnel": {
+      "version": "2026.12.10-ce084634",
+      "sha256": "9e679f693ffed8ad520bf5001591cba5bb6228fba236ffded27c8ba4dfb7db7f"
+    },
+    "cli": {
+      "version": "2026.12.10-bad55ac7",
+      "sha256": "0f8d736c188b023b723f9a0af3bd30f73d4a2b88d6a56f287822c177b2c1b31f"
     }
   }
 }
